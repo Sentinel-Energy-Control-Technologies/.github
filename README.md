@@ -1,6 +1,6 @@
 <div align="center">
 
-  # Welcome to [Organizasyon Adınız]
+  # Welcome to [Sentinel Energy & Control Technologies]
 
   ### ⚡ Empowering industry with smart energy and autonomous systems.
 
